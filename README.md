@@ -1,2 +1,2 @@
 # tkdcobradeva196-bot
-The copleșit bot ever
+The coolest bot ever
